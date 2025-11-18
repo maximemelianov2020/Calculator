@@ -1,4 +1,5 @@
 package labb2;
 
-public class VariableProvider {
+public interface VariableProvider {
+    double get(String name);
 }
